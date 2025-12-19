@@ -1,0 +1,6 @@
+title,targets,distractors,total_options
+請給我【藍色】【紅色】,blue|red,green|yellow|black,5
+請給我【綠色】【黑色】【灰色】,green|black|gray,pink|purple,5
+請給我【粉紅色】【棕色】,pink|brown,red|blue|yellow,5
+請給我【紫色】【黃色】【藍色】,purple|yellow|blue,black|green,5
+請給我【灰色】【紅色】,gray|red,brown|pink|purple,5
